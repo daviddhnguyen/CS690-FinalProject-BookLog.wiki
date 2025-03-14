@@ -2,7 +2,7 @@ Welcome to the CS690-FinalProject-BookLog wiki!
 
 ## Business Requirement
 
-Create a software that improves book goal progress tracking, eliminates duplicate book buying, and improves retention of book material based on real reading data.
+Create a software that improves book goal progress tracking, eliminates duplicate book buying, and improves note taking for material retention based on real reading data.
 
 
 ## Use cases

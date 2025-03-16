@@ -7,8 +7,8 @@ Create a software that improves book goal progress tracking, eliminates duplicat
 
 ## Use cases
 * UC1: Track Reading Progress
-  * FR1: Reader can add book to their library
-  * FR2: Reader shall mark the reading status of a book (unread, in progress, completed)
+  * [FR1: Reader can add book to their library](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/1)
+  * [FR2: Reader shall mark the reading status of a book (unread, in progress, completed)](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/2)
   * FR3: Reader can add start and completion date to a book
   * FR4: Reader can add reading goal based on a chosen frequency
   * FR5: System shall display reading progress based on user reading goal

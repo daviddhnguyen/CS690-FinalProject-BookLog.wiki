@@ -20,7 +20,7 @@ Create a software that improves book goal progress tracking, eliminates duplicat
   * FR10: System shall allow filtering books based on reading status and/or ownership status
   * FR11: System shall require users to authenticate with a username and password before accessing their personal data.
 * UC3: Add Notes to a Book
-  * FR12: Reader can add notes to a book
+  * FR12: Reader can add, remove, and edit notes on any book in their library
   * FR13: System shall allow searching within book information and notes
 
 ## Non-Functional Requirements

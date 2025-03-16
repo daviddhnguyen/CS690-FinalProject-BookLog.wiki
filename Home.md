@@ -18,10 +18,12 @@ Create a software that improves book goal progress tracking, eliminates duplicat
   * FR8: System shall display all books in user library
   * FR9: System shall categorize books based on reading status and/or ownership status
   * FR10: System shall allow filtering books based on reading status and/or ownership status
+  * FR11: System shall require users to authenticate with a username and password before accessing their personal data.
 * UC3: Add Notes to a Book
-  * FR11: Reader can add notes to a book
-  * FR12: System shall allow searching within book information and notes
+  * FR12: Reader can add notes to a book
+  * FR13: System shall allow searching within book information and notes
 
 ## Non-Functional Requirements
 * NF1: System shall have a user-friendly interface for desktop.
 * NF2: System shall ensure data is securely stored and backed up to prevent loss of reading history and notes.
+* NF3: System shall use Google/Github authentication for user accounts.

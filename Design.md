@@ -1,1 +1,1 @@
-Mock up in ExcaliDraw
+Prototype in ExcaliDraw

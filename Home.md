@@ -27,20 +27,20 @@ As the day winds down, Clara reflects on her reading challenge. “I’ve made g
 Create a software that tracks reading progress against a set goal based on real user reading data, eliminates all accidental duplicate book buying, allows note taking for better material retention, and shows the next set of books the user can read.
 
 ## Use cases
-* UC1: Track Reading Progress
+### UC1: Track Reading Progress
   * [FR1: Reader can add book to their library](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/1)
   * [FR2: Reader shall mark the reading status of a book (Want to read, reading, read)](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/3)
   * [FR3: Reader can add start and completion date to a book](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/4)
   * [FR4: Reader can add reading goal based on a chosen frequency](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/5)
   * [FR5: System shall display reading progress based on user reading goal](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/6)
-* UC2: Manage Book Collection
+### UC2: Manage Book Collection
   * [FR6: Reader shall mark ownership status of book in library as (unowned, owned)](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/7)
   * [FR7: Reader can remove book from their library](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/8)
   * [FR8: System shall display all books in user library](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/9)
   * [FR9: System shall categorize books based on reading status and/or ownership status](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/10)
   * [FR10: System shall allow filtering books based on reading status and/or ownership status](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/11)
   * [FR11: System shall require users to authenticate with a username and password before accessing their personal data](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/12)
-* UC3: Add Notes to a Book
+### UC3: Add Notes to a Book
   * [FR12: Reader can add, remove, and edit notes on any book in their library](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/13)
   * [FR13: System shall allow searching within book information and notes](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/14)
 

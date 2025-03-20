@@ -48,6 +48,7 @@ Create a software that motivates readers to reach their annual reading goal, eli
 ## Non-Functional Requirements
 * [NF1: System shall have a user-friendly console interface for desktop](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/16)
 * [NF2: System shall ensure data is securely stored and backed up to prevent loss of reading history and notes](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/17)
+* [NF4: System shall handle 1000 books without performance degradation](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/20)
 
 ## Constraints
 * [C1: Use dontnet version 8 and produce console project as the user interface.](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/19)

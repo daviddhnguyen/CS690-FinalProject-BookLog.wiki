@@ -24,7 +24,7 @@ As the day winds down, Clara reflects on her reading challenge. “I’ve made g
 
 ## Business Requirement
 
-Create a software that tracks reading progress against a set goal based on real user reading data, eliminates all accidental duplicate book buying, allows note taking for better material retention, and shows set of books the user can read.
+Create a software that tracks reading progress against a set goal based on real user reading data, eliminates all accidental duplicate book buying, allows note taking for better material retention, and shows the next set of books the user can read.
 
 ## Use cases
 * UC1: Track Reading Progress

@@ -39,12 +39,11 @@ Create a software that motivates readers to reach their annual reading goal, eli
 ### UC2: Track Reading Progress
   * [FR2: Reader shall mark the reading status of a book (Want to read, reading, read)](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/3)
   * [FR3: Reader can add start and completion date to a book](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/4)
-  * [FR4: Reader can add yearly reading goal](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/5)
+  * [FR4: Reader can add and change yearly reading goal](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/5)
   * [FR5: System shall display reading progress based on user reading goal](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/6)
 
 ### UC3: Add Notes to a Book
   * [FR12: Reader can add, remove, and edit notes on any book in their library](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/13)
-  * [FR13: System shall allow searching within book information and notes](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/14)
 
 ## Non-Functional Requirements
 * [NF1: System shall have a user-friendly console interface for desktop](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/16)

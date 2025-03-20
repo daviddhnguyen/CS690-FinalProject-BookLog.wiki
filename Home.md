@@ -48,7 +48,7 @@ Create a software that helps readers reach their annual reading goal, eliminates
   * [FR12: Reader can add note to any book in their library](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/13)
   * [FR15: Reader can remove note on any book in their library](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/22)
   * [FR16: Reader can edit note on any book in their library](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/23)
-  * [FR16: System shall display note on any book](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/25)
+  * [FR18: System shall display note on any book](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/25)
 
 ## Non-Functional Requirements
 * [NF1: System shall have a user-friendly console interface for desktop](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/16)

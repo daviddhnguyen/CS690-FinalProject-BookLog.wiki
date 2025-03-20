@@ -39,7 +39,7 @@ Create a software that tracks reading progress against a set goal based on real 
   * [FR8: System shall display all books in user library](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/9)
   * [FR9: System shall categorize books based on reading status and/or ownership status](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/10)
   * [FR10: System shall allow filtering books based on reading status and/or ownership status](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/11)
-  * [FR11: System shall require users to authenticate with a username and password before accessing their personal data](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/12)
+
 ### UC3: Add Notes to a Book
   * [FR12: Reader can add, remove, and edit notes on any book in their library](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/13)
   * [FR13: System shall allow searching within book information and notes](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/14)
@@ -47,7 +47,6 @@ Create a software that tracks reading progress against a set goal based on real 
 ## Non-Functional Requirements
 * [NF1: System shall have a user-friendly console interface for desktop](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/16)
 * [NF2: System shall ensure data is securely stored and backed up to prevent loss of reading history and notes](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/17)
-* [NF3: System shall use Google/Github single sign on authentication for user accounts](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/18)
 
 ## Constraints
 * [C1: Use dontnet version 8 and produce console project as the user interface.](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/19)

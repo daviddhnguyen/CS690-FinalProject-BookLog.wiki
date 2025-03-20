@@ -39,7 +39,7 @@ Create a software that motivates readers to reach their annual reading goal, eli
 ### UC2: Track Reading Progress
   * [FR2: Reader shall mark the reading status of a book (Want to read, reading, read)](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/3)
   * [FR3: Reader can add start and completion date to a book](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/4)
-  * [FR4: Reader can add reading goal based on a chosen frequency](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/5)
+  * [FR4: Reader can add yearly reading goal](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/5)
   * [FR5: System shall display reading progress based on user reading goal](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/6)
 
 ### UC3: Add Notes to a Book

@@ -50,4 +50,4 @@ Create a software that improves book goal progress tracking, eliminates duplicat
 * [NF3: System shall use Google/Github single sign on authentication for user accounts](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/16)
 
 ## Constraints
-* [C1: Use dontnet version 8 and produce console project as the user interface.](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/17)
+* [C1: Use dontnet version 8 and produce console project as the user interface.](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/19)

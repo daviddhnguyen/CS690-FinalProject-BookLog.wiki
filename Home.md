@@ -24,7 +24,7 @@ As the day winds down, Clara reflects on her reading challenge. “I’ve made g
 
 ## Business Requirement
 
-Create a software that helps readers to reach their annual reading goal, eliminates all accidental duplicate book buying, and improves retention of key points of a book.
+Create a software that helps readers reach their annual reading goal, eliminates all accidental duplicate book buying, and improves retention of key points of a book.
 
 ## Use cases
 

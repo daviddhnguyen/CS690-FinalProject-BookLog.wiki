@@ -48,4 +48,6 @@ Create a software that improves book goal progress tracking, eliminates duplicat
 * [NF1: System shall have a user-friendly interface for desktop](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/14)
 * [NF2: System shall ensure data is securely stored and backed up to prevent loss of reading history and notes](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/15)
 * [NF3: System shall use Google/Github single sign on authentication for user accounts](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/16)
-* [NF4: Use dontnet version 8 and produce console project as the user interface.](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/17)
+
+## Constraints
+* [C1: Use dontnet version 8 and produce console project as the user interface.](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/17)

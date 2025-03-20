@@ -40,7 +40,7 @@ Create a software that motivates readers to reach their annual reading goal, eli
   * [FR2: Reader shall mark the reading status of a book (Want to read, reading, read)](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/3)
   * [FR3: Reader can add start date to a book](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/4)
   * [FR14: Reader can add completion date to a book](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/21)
-  * [FR4: Reader can add and change yearly reading goal](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/5)
+  * [FR4: Reader can add yearly reading goal](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/5)
   * [FR17: Reader can change yearly reading goal](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/24)
   * [FR5: System shall display reading progress based on user reading goal](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/6)
 

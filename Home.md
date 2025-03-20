@@ -56,4 +56,5 @@ Create a software that helps readers reach their annual reading goal, eliminates
 * [NF4: System shall handle 1000 books without performance degradation](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/20)
 
 ## Constraints
-* [C1: Use dontnet version 8 and produce console project as the user interface.](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/19)
+* [C1: Use .NET version 8](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/19)
+* [C2: Produce console project as the user interface](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/26)

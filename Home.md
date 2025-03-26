@@ -36,10 +36,10 @@ Create a software that helps readers reach their annual reading goal, eliminates
   * [FR8: System shall display all books in user library](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/9)
   * [FR9: System shall categorize books based on reading status and/or ownership status](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/10)
   * [FR10: System shall allow filtering books based on reading status and/or ownership status](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/11)
-
-### UC2: Track Reading Progress
   * [FR3: Reader can add start date to a book](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/4)
   * [FR14: Reader can add completion date to a book](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/21)
+
+### UC2: Track Reading Progress
   * [FR4: Reader can add yearly reading goal](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/5)
   * [FR17: Reader can change yearly reading goal](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/24)
   * [FR5: System shall display reading progress based on user reading goal](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/6)

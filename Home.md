@@ -30,6 +30,7 @@ Create a software that helps readers reach their annual reading goal, eliminates
 
 ### UC1: Manage Book Collection
   * [FR1: Reader can add book to their library](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/1)
+  * [FR2: Reader shall mark the reading status of a book (Want to read, reading, read)](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/3)
   * [FR6: Reader shall mark ownership status of book in library as (unowned, owned)](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/7)
   * [FR7: Reader can remove book from their library](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/8)
   * [FR8: System shall display all books in user library](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/9)
@@ -37,7 +38,6 @@ Create a software that helps readers reach their annual reading goal, eliminates
   * [FR10: System shall allow filtering books based on reading status and/or ownership status](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/11)
 
 ### UC2: Track Reading Progress
-  * [FR2: Reader shall mark the reading status of a book (Want to read, reading, read)](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/3)
   * [FR3: Reader can add start date to a book](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/4)
   * [FR14: Reader can add completion date to a book](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/21)
   * [FR4: Reader can add yearly reading goal](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/5)

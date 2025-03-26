@@ -8,7 +8,7 @@ Domain Model
   * Author
   * ISBN
 * UserBook
-  * Book
+  * Title
   * Ownership_Status
   * Reading_Status
   * Notes

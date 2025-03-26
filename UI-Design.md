@@ -1,9 +1,10 @@
 UI Design
 
-* Homepage: Select Mode
-  * View Book List Page OR View Reading Progress Page
+* **Homepage**
+  * View Book List Page
+  * View Reading Progress Page
 
-* View Book List Page
+* **View Book List Page**
 
   * Select existing book
     * Edit book info
@@ -38,7 +39,7 @@ UI Design
 
   * Select go back to homepage
 
-* View Reading Progress Page
+* **View Reading Progress Page**
 
   * View read book total vs annual reading goal
 

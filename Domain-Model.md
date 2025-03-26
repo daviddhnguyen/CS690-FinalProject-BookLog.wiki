@@ -3,20 +3,20 @@ Domain Model
 * Reader
   * Name
   * Reading_Goal
+  * Books_Read
+* Shelf
+  * Book_Title
 * Book
   * Title
   * Author
   * ISBN
+  * Pages
 * UserBook
   * Book_Title
   * Start_Date
   * Completion_Date
   * Ownership_Status
   * Reading_Status
-* ReadingLog
-  * Book_Title
+  * Notes
 
-
-
-![Screenshot from 2025-03-25 23-16-09](https://github.com/user-attachments/assets/7ea7b94a-28ec-4f8e-bae8-31211893d3e3)
-
+![Screenshot from 2025-03-26 14-07-38](https://github.com/user-attachments/assets/c6729251-c9da-42d5-9326-0f6c871ed5bf)

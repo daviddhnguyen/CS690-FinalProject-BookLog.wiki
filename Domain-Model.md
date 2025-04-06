@@ -13,5 +13,5 @@ Domain Model
   * Read
   * Note
 * ReadingGoal
-  * annual_goal
+  * Annual_goal
 

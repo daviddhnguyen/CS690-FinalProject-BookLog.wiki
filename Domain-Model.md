@@ -16,4 +16,4 @@ Domain Model
   * Reading_Goal
 
 
-![image](https://github.com/user-attachments/assets/ab233eaa-b7b5-4813-9ec8-89f780db66f1)
+![image](https://github.com/user-attachments/assets/2e25f643-c7e7-42bd-a5c1-4c678e798e8f)

@@ -5,13 +5,15 @@ Domain Model
   * Author
   * ISBN
   * Pages
-* Shelf
+* LibraryEntry
   * Book_Title
   * Date_Added
   * Date_finished
-  * Owned
   * Read
+  * Owned
   * Note
-* ReadingGoal
-  * Annual_goal
+* Reader
+  * Reading_Goal
 
+
+![image](https://github.com/user-attachments/assets/ab233eaa-b7b5-4813-9ec8-89f780db66f1)

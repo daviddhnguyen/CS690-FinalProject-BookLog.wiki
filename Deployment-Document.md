@@ -1,7 +1,7 @@
 ## Download the executable
 * Go to the latest release:
 > * [https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/releases/](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/releases/)
-* Download the executable called `BookLogProject.zip`
+* Download the executable called `BookLogProject_V1.0.0.zip`
 * Unzip it in your local directory
 
 ## Running the application

@@ -22,8 +22,8 @@ This document is to show how to run and use the application.
 
   * Select `Back to shelf` to return to the book shelf.
   * Select `Remove a book` to remove an existing book from your book shelf.
-    * Select the `title` of the book you want to remove.
-    * ![image](https://github.com/user-attachments/assets/8dc56a16-37df-45e7-b0d2-960ddb16d4b4)
+    * Select the `title` of the book you want to remove or `cancel`.
+    * ![Screenshot 2025-04-06 at 10 54 09 PM](https://github.com/user-attachments/assets/e53b19ae-9d39-477e-982d-d239a10c6ae3)
   * Select `Home` to go back to the main menu.
 
 * Select `Reading Progress` to see the count of books read, owned, total on the shelf, and to view and update the annual reading goal. 

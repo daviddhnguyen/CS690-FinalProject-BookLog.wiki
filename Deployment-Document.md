@@ -6,6 +6,7 @@
 
 ## Running the application
 * Install dotnet runtime [.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
-* Go inside the directory you have unzipped
+* Open a new terminal window.
+* Navigate to the directory you have unzipped the file.
 * Run the following command in terminal
   * `dotnet BookLog.dll`

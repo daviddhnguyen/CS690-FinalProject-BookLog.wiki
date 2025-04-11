@@ -33,6 +33,9 @@ The repository is protected so you can not directly commit to the main branch. P
 ### Making a release
 * Inside the solution directory
   * `dotnet publish`
-  * Copy/paste `shelf.txt` file to the publish folder noted in the output of the command
-  * `zip -r BookLogProject.zip *` to create the zip file of the executables
+  * *If you want existing book list. 
+    * Copy/paste `shelf.txt` file to the publish folder noted in the output of the command
+  * Open an integrated terminal in the published folder (e.g. `net8.0`)
+  * Run `dotnet BookLog.dll` to use the app
+  * Run `zip -r BookLogProject.zip *` to create the zip file of the executables
 * Create a new release in GitHub with the appropriate version number and notes

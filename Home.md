@@ -34,8 +34,6 @@ Create a software that helps readers reach their annual reading goal, eliminates
   * [FR6: Reader shall mark ownership status of book in library as (unowned, owned)](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/7)
   * [FR7: Reader can remove book from their library](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/8)
   * [FR8: System shall display all books in user library](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/9)
-  * [FR9: System shall categorize books based on reading status and/or ownership status](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/10)
-  * [FR10: System shall allow filtering books based on reading status and/or ownership status](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/11)
   * [FR3: Reader can add start date to a book](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/4)
   * [FR14: Reader can add completion date to a book](https://github.com/daviddhnguyen/CS690-FinalProject-BookLog/issues/21)
 
